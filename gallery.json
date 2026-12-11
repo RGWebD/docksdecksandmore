@@ -6,12 +6,6 @@
   "cat": "docks"
  },
  {
-  "src": "img/boathouse-long-dock-800.webp",
-  "full": "img/boathouse-long-dock-1600.webp",
-  "alt": "Long walkway dock leading out to a covered boat house on wide open water",
-  "cat": "boathouses"
- },
- {
   "src": "img/deck-water-tall-800.webp",
   "full": "img/deck-water-tall-1600.webp",
   "alt": "Raised wooden deck with built-in benches beside a rock shoreline",
@@ -52,12 +46,6 @@
   "full": "img/bulkhead-porch-1600.webp",
   "alt": "Bulkhead running along the water in front of a home with a screened porch",
   "cat": "bulkheads"
- },
- {
-  "src": "img/deck-new-build-800.webp",
-  "full": "img/deck-new-build-1600.webp",
-  "alt": "Freshly built ground-level wooden deck in a backyard",
-  "cat": "decks"
  },
  {
   "src": "img/boathouse-lift-800.webp",

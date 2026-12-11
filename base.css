@@ -72,8 +72,8 @@ section{position:relative;padding:clamp(4rem,9vw,7rem) 0}
 .hero{background:radial-gradient(90% 80% at 80% 20%,#2f7d4f55,transparent 60%),linear-gradient(160deg,#0b1d1a 0,var(--deep) 40%,#123c3a 100%);color:#fff;padding:clamp(7.5rem,12vw,9rem) 0 clamp(5rem,9vw,7rem);overflow:hidden}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero .grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
-.hero h1 .strike{position:relative;display:inline-block;color:#ffffff88}
-.hero h1 .strike::after{content:"";position:absolute;left:-4%;right:-4%;top:52%;height:.11em;background:var(--sun);transform:scaleX(0);transform-origin:0;animation:strike .8s 1s cubic-bezier(.6,0,.2,1) forwards;border-radius:4px}
+.hero h1 .strike{position:relative;display:inline-block}
+.hero h1 .strike::after{content:"";position:absolute;left:-4%;right:-4%;top:94%;height:.09em;background:var(--sun);transform:scaleX(0);transform-origin:0;animation:strike .8s 1s cubic-bezier(.6,0,.2,1) forwards;border-radius:4px}
 .hero h1 .drop{display:inline-block;animation:dropin .9s 1.4s cubic-bezier(.3,1.6,.5,1) both}
 @keyframes strike{to{transform:scaleX(1)}}@keyframes dropin{0%{opacity:0;transform:translateY(-60px) rotate(-8deg)}100%{opacity:1;transform:none}}
 .lead{font-size:1.18rem;max-width:36em;opacity:.92}
