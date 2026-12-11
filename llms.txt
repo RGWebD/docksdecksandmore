@@ -1,0 +1,27 @@
+# Docks, Decks & More
+> Family-owned marine construction business in Jacksonville Beach, FL, serving Northeast Florida since 2001. Docks and floating docks, decks, boat houses, boat lifts and bulkheads (vinyl or wood). Residential and commercial.
+
+- Phone: (904) 226-3688
+- Email: maustin@docksdecksandmore.com
+- Hours: Monday–Friday 7 AM–6 PM; closed Saturday and Sunday
+- Google rating: 4.9 from 8 reviews
+- Google Business Profile: https://www.google.com/maps?cid=12760500402711247370
+- Facebook: https://www.facebook.com/DocksDecks/
+- Service areas: Jacksonville Beach, Jacksonville, Orange Park, St. Augustine
+
+## Pages
+- [Index](https://rgwebd.github.io/docksdecksandmore/)
+- [Services](https://rgwebd.github.io/docksdecksandmore/services.html)
+- [Docks Floating Docks](https://rgwebd.github.io/docksdecksandmore/docks-floating-docks.html)
+- [Decks](https://rgwebd.github.io/docksdecksandmore/decks.html)
+- [Boat Houses Boat Lifts](https://rgwebd.github.io/docksdecksandmore/boat-houses-boat-lifts.html)
+- [Bulkheads](https://rgwebd.github.io/docksdecksandmore/bulkheads.html)
+- [Jacksonville Beach](https://rgwebd.github.io/docksdecksandmore/jacksonville-beach.html)
+- [Jacksonville](https://rgwebd.github.io/docksdecksandmore/jacksonville.html)
+- [Orange Park](https://rgwebd.github.io/docksdecksandmore/orange-park.html)
+- [St Augustine](https://rgwebd.github.io/docksdecksandmore/st-augustine.html)
+- [About](https://rgwebd.github.io/docksdecksandmore/about.html)
+- [Reviews](https://rgwebd.github.io/docksdecksandmore/reviews.html)
+- [Faq](https://rgwebd.github.io/docksdecksandmore/faq.html)
+- [Contact](https://rgwebd.github.io/docksdecksandmore/contact.html)
+- [Gallery](https://rgwebd.github.io/docksdecksandmore/gallery.html)
